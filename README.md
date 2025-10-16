@@ -30,7 +30,7 @@ Mi objetivo es seguir creciendo en el campo del desarrollo web, fortaleciendo mi
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tu-usuario&layout=compact&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=tu-usuario&theme=tokyonight)
+
 
 ---
 
