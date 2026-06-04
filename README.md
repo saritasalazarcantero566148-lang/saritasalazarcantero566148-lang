@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy sarita salazar 
 
-## 💻 Técnico en Programación de Software | Estudiante de Tecnología en Análisis y Desarrollo de Software
+## 💻 Tecnologa en Programación de Software | Estudiante de Tecnología en Análisis y Desarrollo de Software
 
 Soy un **desarrollador Full Stack** con formación técnica en programación y actualmente estudiante de un **tecnólogo en Análisis y Desarrollo de Software**.  
 Apasionado por la tecnología, me gusta crear soluciones web completas, funcionales y con una buena experiencia de usuario. Busco mejorar constantemente mis habilidades y contribuir con proyectos que generen impacto positivo.
@@ -10,7 +10,7 @@ Apasionado por la tecnología, me gusta crear soluciones web completas, funciona
 ### 🧠 Tecnologías y habilidades
 
 - **Frontend:** HTML5, CSS3, JavaScript  
-- **Backend:** PHP  
+- **Backend:** PHP, python 
 - **Base de datos:** MySQL (modelado y diseño de bases de datos relacionales)  
 - **Control de versiones:** Git y GitHub  
 - **Metodologías:** Trabajo colaborativo, desarrollo ágil y mejora continua  
